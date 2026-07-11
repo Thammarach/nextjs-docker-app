@@ -52,7 +52,7 @@ pipeline {
 
 	environment {
 		DOCKER_HUB_CREDENTIALS_ID = 'dockerhub-cred'
-		DOCKER_REPO               = 'iamsamitdev/nextjs-docker-app'
+		DOCKER_REPO               = 'thammarach/nextjs-docker-app'
 		DEV_APP_NAME              = 'nextjs-app-dev'
 		DEV_HOST_PORT             = '4001'
 		PROD_APP_NAME             = 'nextjs-app-prod'
